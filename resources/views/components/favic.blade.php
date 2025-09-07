@@ -1,0 +1,1 @@
+  <link rel="icon" type="image/png" href="{{ asset('mcq_icon.png') }}">
